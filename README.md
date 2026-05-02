@@ -22,8 +22,8 @@ Play the specified YouTube URL for each concurrent instance
 Configuration
 Open Views.py and edit:
 
-video_url inside Views.main to change the target video
-instances inside Views.main to change concurrency
+video_url inside RunViews.main to change the target video
+instances inside RunViews.main to change concurrency
 headless option at p.chromium.launch(headless=True) to False to see the browser
 If you want shorter or longer watch time, edit the sleep duration in Views.play_youtube_video.
 
