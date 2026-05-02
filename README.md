@@ -9,6 +9,7 @@ Small Python script that launches multiple concurrent Playwright browser context
 
 ## Install
 pip install playwright
+
 python -m playwright install
 
 Usage
